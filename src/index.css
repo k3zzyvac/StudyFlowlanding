@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #7C3AED;
+  --color-secondary: #0EA5E9;
+  --color-dark-bg: #09090B;
+}
+
+/* Fallback styles in case Tailwind fails to load immediately */
+body {
+  background-color: #09090B;
+  color: white;
+  font-family: sans-serif;
+  margin: 0;
+}
+
+@layer base {
+  body {
+    @apply bg-dark-bg text-white font-sans antialiased;
+  }
+}
